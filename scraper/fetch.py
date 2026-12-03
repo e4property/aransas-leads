@@ -96,8 +96,16 @@ def open_notice_search(drv):
 
 
 def run_search(drv, start, end):
-    inputs = [i for i in drv.find_elements(By.CSS_SELECTOR, "input[placeholder='mm/dd/yyyy']") if i.is_displayed()]
+    inputs = []
+    for _ in range(20):
+        inputs = [i for i in drv.find_elements(By.CSS_SELECTOR, "input[placeholder='mm/dd/yyyy']") if i.is_displayed()]
+        if len(inputs) >= 2:
+            break
+        time.sleep(1)
     if len(inputs) < 2:
+        body = drv.find_element(By.TAG_NAME, "body").text[:500].replace("
+", " | ")
+        log.error(f"date inputs not found. url={drv.current_url} title={drv.title!r} body={body!r}")
         raise RuntimeError("date inputs not found")
     for el, val in zip(inputs[:2], (start.strftime("%m/%d/%Y"), end.strftime("%m/%d/%Y"))):
         el.click()
