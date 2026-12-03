@@ -1,0 +1,71 @@
+[
+ {
+  "doc_number": "DOC714S52",
+  "county": "aransas",
+  "type": "NOF",
+  "source": "tyler-selfservice",
+  "owner": "Vannapha Phouthong",
+  "address": "1110 VANNAPHA, ROCKPORT TX 78382",
+  "city": "Rockport",
+  "zip": "78382",
+  "date_filed": "11/2026",
+  "legal_desc": "Swickheimer, BLOCK 256, Lot 70-F3, ACRES 0.5",
+  "ghl_tag": "aransas_lead",
+  "dash_dispo": "new",
+  "ghl_pushed": false,
+  "ghl_id": "",
+  "duplicate": false,
+  "run_ts": "2026-12-03T16:56:28.279915+00:00",
+  "is_new": true,
+  "flags": [
+   "NEW"
+  ],
+  "recorded": "11/24/2026 10:26 AM",
+  "sale_date": "01/05/2027",
+  "days_until_sale": 33,
+  "borrowers": [
+   "Vannapha Phou Thong",
+   "Vannapha Phouthong",
+   "Vannapha Elizabeth Marie"
+  ],
+  "lender": "21St Mortgage Corporation",
+  "trustee": "Mendoza Sandra",
+  "prop_id": "8820578",
+  "appraised_value": "202280",
+  "enrich_source": "ARANSASCAD:owner"
+ },
+ {
+  "doc_number": "DOC713S112",
+  "county": "aransas",
+  "type": "NOF",
+  "source": "tyler-selfservice",
+  "owner": "Rodriguez Johnny Etux Esmeralda",
+  "address": "1409 E ALAMITO ST, ROCKPORT TX 78382",
+  "city": "Rockport",
+  "zip": "78382",
+  "date_filed": "11/2026",
+  "legal_desc": "SMITH AND WOOD, BLOCK 202, LOT 9 & 10 - EAST 1/2 OF EACH, & NE/4 OF 11",
+  "ghl_tag": "aransas_lead",
+  "dash_dispo": "new",
+  "ghl_pushed": false,
+  "ghl_id": "",
+  "duplicate": false,
+  "run_ts": "2026-12-03T16:56:28.279915+00:00",
+  "is_new": true,
+  "flags": [
+   "NEW"
+  ],
+  "recorded": "11/19/2026 08:36 AM",
+  "sale_date": "01/05/2027",
+  "days_until_sale": 33,
+  "borrowers": [
+   "Rodriguez Johnny",
+   "Rodriguez Esmeralda"
+  ],
+  "lender": "Mortgage Electronic Registration Systems Inc Nom, Ahl Funding, American Home Loans",
+  "trustee": "",
+  "prop_id": "33189",
+  "appraised_value": "364270",
+  "enrich_source": "ARANSASCAD:owner"
+ }
+]
