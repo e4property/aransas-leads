@@ -103,8 +103,7 @@ def run_search(drv, start, end):
             break
         time.sleep(1)
     if len(inputs) < 2:
-        body = drv.find_element(By.TAG_NAME, "body").text[:500].replace("
-", " | ")
+        body = drv.find_element(By.TAG_NAME, "body").text[:500].replace(chr(10), " | ")
         log.error(f"date inputs not found. url={drv.current_url} title={drv.title!r} body={body!r}")
         raise RuntimeError("date inputs not found")
     for el, val in zip(inputs[:2], (start.strftime("%m/%d/%Y"), end.strftime("%m/%d/%Y"))):
