@@ -26,11 +26,10 @@
   "borrowers": [
    "Vannapha Phou Thong",
    "Vannapha Phouthong",
-   "Vannapha Elizabeth Marie",
-   "Mendoza Sandra Et Al"
+   "Vannapha Elizabeth Marie"
   ],
   "lender": "21St Mortgage Corporation",
-  "trustee": "",
+  "trustee": "Mendoza Sandra",
   "prop_id": "8820578",
   "appraised_value": "202280",
   "enrich_source": "ARANSASCAD:owner"
