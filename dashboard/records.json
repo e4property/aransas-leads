@@ -67,5 +67,97 @@
   "prop_id": "33189",
   "appraised_value": "364270",
   "enrich_source": "ARANSASCAD:owner"
+ },
+ {
+  "doc_number": "DOC724S10",
+  "county": "aransas",
+  "type": "NOF",
+  "source": "tyler-selfservice",
+  "owner": "Morrison Hugh M Etux Sara W",
+  "address": "2309 EDGEWATER CT, ROCKPORT TX 78382",
+  "city": "Rockport",
+  "zip": "78382",
+  "date_filed": "12/2026",
+  "legal_desc": "Harbor Oaks Unit 7, BLOCK 1, Lot 26",
+  "ghl_tag": "aransas_lead",
+  "dash_dispo": "new",
+  "ghl_pushed": false,
+  "ghl_id": "",
+  "duplicate": false,
+  "run_ts": "2026-12-15T14:41:14.552047+00:00",
+  "is_new": true,
+  "flags": [
+   "NEW"
+  ],
+  "recorded": "12/10/2026 09:41 AM",
+  "sale_date": "01/05/2027",
+  "days_until_sale": 21,
+  "borrowers": [
+   "Morrison Hugh M",
+   "Morrison Sara W"
+  ],
+  "lender": "Mortgage Electronic Registration Systems Inc Nom, Residential Credit Oppprtunities Trust Ix-C, Rocket Mortgage Llc",
+  "trustee": "",
+  "prop_id": "20513",
+  "appraised_value": "1095030",
+  "enrich_source": "ARANSASCAD:owner"
+ },
+ {
+  "doc_number": "DOC724S2",
+  "county": "aransas",
+  "type": "NOF",
+  "source": "tyler-selfservice",
+  "owner": "",
+  "address": "",
+  "city": "",
+  "zip": "",
+  "date_filed": "12/2026",
+  "legal_desc": "",
+  "ghl_tag": "aransas_lead",
+  "dash_dispo": "new",
+  "ghl_pushed": false,
+  "ghl_id": "",
+  "duplicate": false,
+  "run_ts": "2026-12-15T14:41:14.552047+00:00",
+  "is_new": true,
+  "flags": [
+   "NEW"
+  ],
+  "recorded": "12/10/2026 08:14 AM",
+  "sale_date": "01/05/2027",
+  "days_until_sale": 21,
+  "borrowers": [],
+  "lender": "Mortgage Electronic Registration Systems Inc Nom, Pennymac Loan Services Llc, Bank Of America Na",
+  "trustee": "Kelley Juanita G, Mendoza Sandra"
+ },
+ {
+  "doc_number": "DOC724S1",
+  "county": "aransas",
+  "type": "NOF",
+  "source": "tyler-selfservice",
+  "owner": "Hutson Dan",
+  "address": "",
+  "city": "",
+  "zip": "",
+  "date_filed": "12/2026",
+  "legal_desc": "",
+  "ghl_tag": "aransas_lead",
+  "dash_dispo": "new",
+  "ghl_pushed": false,
+  "ghl_id": "",
+  "duplicate": false,
+  "run_ts": "2026-12-15T14:41:14.552047+00:00",
+  "is_new": true,
+  "flags": [
+   "NEW"
+  ],
+  "recorded": "12/10/2026 08:14 AM",
+  "sale_date": "01/05/2027",
+  "days_until_sale": 21,
+  "borrowers": [
+   "Hutson Dan"
+  ],
+  "lender": "Mortgage Electronic Registration Systems Inc Nom, Guild Mortgage Company",
+  "trustee": "Mendoza Sandra, Auction.Com"
  }
 ]
