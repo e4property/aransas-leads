@@ -22,15 +22,14 @@
   ],
   "recorded": "11/24/2026 10:26 AM",
   "sale_date": "01/05/2027",
-  "days_until_sale": 14,
+  "days_until_sale": 13,
   "borrowers": [
    "Vannapha Phou Thong",
    "Vannapha Phouthong",
-   "Vannapha Elizabeth Marie",
-   "Mendoza Sandra Et Al"
+   "Vannapha Elizabeth Marie"
   ],
   "lender": "21St Mortgage Corporation",
-  "trustee": "",
+  "trustee": "Mendoza Sandra",
   "prop_id": "8820578",
   "appraised_value": "202280",
   "enrich_source": "ARANSASCAD:owner"
@@ -58,7 +57,7 @@
   ],
   "recorded": "11/19/2026 08:36 AM",
   "sale_date": "01/05/2027",
-  "days_until_sale": 14,
+  "days_until_sale": 13,
   "borrowers": [
    "Rodriguez Johnny",
    "Rodriguez Esmeralda"
@@ -92,7 +91,7 @@
   ],
   "recorded": "12/10/2026 09:41 AM",
   "sale_date": "01/05/2027",
-  "days_until_sale": 14,
+  "days_until_sale": 13,
   "borrowers": [
    "Morrison Hugh M",
    "Morrison Sara W"
@@ -126,12 +125,10 @@
   ],
   "recorded": "12/10/2026 08:14 AM",
   "sale_date": "01/05/2027",
-  "days_until_sale": 14,
-  "borrowers": [
-   "Kelley Juanita G"
-  ],
+  "days_until_sale": 13,
+  "borrowers": [],
   "lender": "Mortgage Electronic Registration Systems Inc Nom, Pennymac Loan Services Llc, Bank Of America Na",
-  "trustee": "Mendoza Sandra",
+  "trustee": "Kelley Juanita G, Mendoza Sandra",
   "prop_id": "35097",
   "appraised_value": "315450",
   "enrich_source": "ARANSASCAD:owner"
@@ -159,7 +156,7 @@
   ],
   "recorded": "12/10/2026 08:14 AM",
   "sale_date": "01/05/2027",
-  "days_until_sale": 14,
+  "days_until_sale": 13,
   "borrowers": [
    "Hutson Dan"
   ],
@@ -189,7 +186,7 @@
   ],
   "recorded": "12/14/2026 09:55 AM",
   "sale_date": "01/05/2027",
-  "days_until_sale": 14,
+  "days_until_sale": 13,
   "borrowers": [
    "Watkins Raina E",
    "Watkins Jimmy O",
@@ -224,7 +221,7 @@
   ],
   "recorded": "12/17/2026 08:55 AM",
   "sale_date": "02/02/2027",
-  "days_until_sale": 42,
+  "days_until_sale": 41,
   "borrowers": [
    "Garza Juan Jr"
   ],
