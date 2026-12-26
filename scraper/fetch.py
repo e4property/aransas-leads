@@ -32,6 +32,7 @@ from pathlib import Path
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
+from removed import drop_removed   # only drops leads the user asked to remove
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger(__name__)
@@ -325,8 +326,10 @@ def main():
         log.info(f"CAD lookups: {hits}/{looked} matched")
     finally:
         drv.quit()
-    final = sorted(out.values(), key=lambda x: (x.get("days_until_sale") is None, x.get("days_until_sale") or 0))
-    final = [x for x in final if (x.get("days_until_sale") or 0) >= -1]
+    for x in out.values():                # records not re-seen this run would keep an old countdown
+        if x.get("sale_date"):
+            x["days_until_sale"] = (datetime.strptime(x["sale_date"], "%m/%d/%Y").date() - today).days
+    final = drop_removed(sorted(out.values(), key=lambda x: (x.get("days_until_sale") is None, x.get("days_until_sale") or 0)))
     RECORDS_PATH.parent.mkdir(parents=True, exist_ok=True)
     RECORDS_PATH.write_text(json.dumps(final, ensure_ascii=False, indent=1), encoding="utf-8")
     log.info(f"wrote {len(final)} records to {RECORDS_PATH}")
