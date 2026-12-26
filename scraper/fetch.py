@@ -58,7 +58,7 @@ def get_driver():
     opts.add_argument("--no-sandbox")
     opts.add_argument("--disable-gpu")
     opts.add_argument("--window-size=1280,1600")
-    opts.add_argument("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36")
+    # The browser says what it is: no disguise flags and no made-up user-agent.
     return webdriver.Chrome(options=opts)
 
 
