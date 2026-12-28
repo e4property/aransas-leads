@@ -1,5 +1,36 @@
 [
  {
+  "doc_number": "DOC728S24",
+  "county": "aransas",
+  "type": "NOF",
+  "source": "tyler-selfservice",
+  "owner": "Bliss Daniel Haven & William Larew",
+  "address": "",
+  "city": "",
+  "zip": "",
+  "date_filed": "12/2026",
+  "legal_desc": "",
+  "ghl_tag": "aransas_lead",
+  "dash_dispo": "new",
+  "ghl_pushed": false,
+  "ghl_id": "",
+  "duplicate": false,
+  "run_ts": "2026-12-28T19:14:45.082243+00:00",
+  "is_new": true,
+  "flags": [
+   "NEW"
+  ],
+  "recorded": "12/22/2026",
+  "sale_date": "02/02/2027",
+  "days_until_sale": 36,
+  "borrowers": [
+   "Bliss Daniel Haven",
+   "William Larew"
+  ],
+  "lender": "Mortgage Electronic Registration Systems Inc Nom, Midfirst Bank By Nom, Midland Mortgage By Nom",
+  "trustee": "Auction.Com Llc"
+ },
+ {
   "doc_number": "DOC714S52",
   "county": "aransas",
   "type": "NOF",
